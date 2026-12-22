@@ -9,7 +9,7 @@ every key you press.
 
 <img src="docs/images/ripples.gif" alt="Fire, water, rainbow, electric and shockwave ripples spreading across the keyboard" width="640">
 
-## [⬇ Download for Windows](../../releases/latest)
+## [⬇ Download for Windows](https://github.com/Mayank11549X/kreo-swarm-lighting/releases/latest)
 
 Free · Works on Windows 10 and 11 · Nothing to install
 
@@ -111,7 +111,7 @@ gentler ones, so the keyboard doesn't become a blur of colour.
 
 ## How to get started
 
-1. **[Download the app](../../releases/latest).** Under "Assets", click the
+1. **[Download the app](https://github.com/Mayank11549X/kreo-swarm-lighting/releases/latest).** Under "Assets", click the
    file ending in **`win64.zip`**.
 2. **Unzip it.** Right-click the downloaded file, choose **Extract All…**, then
    **Extract**. Put it anywhere you like, such as your Documents folder.
@@ -194,7 +194,7 @@ turn on **Settings → Start with Windows**.
 <details>
 <summary><b>Still stuck?</b></summary>
 
-[Open an issue](../../issues) and describe what you see. It helps to attach
+[Open an issue](https://github.com/Mayank11549X/kreo-swarm-lighting/issues) and describe what you see. It helps to attach
 the log file: in the app, go to **Settings → Open settings folder** and look in
 the `logs` folder.
 </details>
