@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kreo-swarm-lighting"
+dynamic = ["version"]
+description = "Custom, software-drawn RGB lighting for the Kreo Swarm keyboard"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["hidapi>=0.14.0", "PySide6-Essentials>=6.7"]
+keywords = ["kreo", "swarm", "keyboard", "rgb", "lighting", "hid"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: Microsoft :: Windows",
+    "Environment :: Win32 (MS Windows)",
+    "License :: OSI Approved :: MIT License",
+]
+
+[project.urls]
+Homepage = "https://github.com/Mayank11549X/kreo-swarm-lighting"
+Issues = "https://github.com/Mayank11549X/kreo-swarm-lighting/issues"
+
+[project.optional-dependencies]
+build = ["pyinstaller>=6.0"]
+
+[project.gui-scripts]
+kreo-swarm-lighting = "kreo_backlight.app:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "kreo_backlight.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,29 @@
+name: Release
+
+# Push a tag like v2.0.0 to build the portable zip and attach it to a GitHub release.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Test
+        run: |
+          python -m venv .venv
+          .venv\Scripts\python.exe -m pip install -e .
+          .venv\Scripts\python.exe -m unittest discover -s tests -t .
+      - name: Build portable zip
+        run: powershell -ExecutionPolicy Bypass -File scripts\build.ps1
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.zip
+          generate_release_notes: true
